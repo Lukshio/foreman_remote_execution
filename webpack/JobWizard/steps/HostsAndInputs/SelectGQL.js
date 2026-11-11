@@ -45,5 +45,10 @@ export const useNameSearchGQL = apiKey => {
 };
 
 export const SelectGQL = props => (
-  <SearchSelect {...props} isMulti useNameSearch={useNameSearchGQL} />
+  <SearchSelect
+    {...props}
+    isMulti
+    useNameSearch={useNameSearchGQL}
+    warnOnScopedSearchSyntax
+  />
 );

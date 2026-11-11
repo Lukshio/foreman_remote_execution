@@ -29,5 +29,10 @@ export const useNameSearchAPI = (apiKey, url) => {
 };
 
 export const SelectAPI = props => (
-  <SearchSelect {...props} isMulti useNameSearch={useNameSearchAPI} />
+  <SearchSelect
+    {...props}
+    isMulti
+    useNameSearch={useNameSearchAPI}
+    warnOnScopedSearchSyntax
+  />
 );
